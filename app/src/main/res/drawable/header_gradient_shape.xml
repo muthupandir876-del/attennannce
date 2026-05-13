@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- பிரீமியம் நீல நிற கிரேடியன்ட் -->
+    <gradient
+        android:startColor="#1A237E"
+        android:centerColor="#283593"
+        android:endColor="#3949AB"
+        android:angle="45" />
+
+    <!-- கீழ் பகுதியில் மட்டும் அழகான வளைவு (Curved Corners) -->
+    <corners
+        android:bottomLeftRadius="40dp"
+        android:bottomRightRadius="40dp" />
+
+</shape>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Circle background -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M50,50 m-48,0 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0"/>
+
+    <!-- Person body / silhouette -->
+    <!-- Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,22 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/>
+
+    <!-- Shoulders / body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,58 Q28,42 50,42 Q72,42 72,58 L72,62 Q72,65 68,65 L32,65 Q28,65 28,62 Z"/>
+
+    <!-- Checkmark on right bottom -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M57,68 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M49,68 L53,73 L65,62"/>
+
+</vector>

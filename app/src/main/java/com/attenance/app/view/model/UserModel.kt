@@ -1,0 +1,9 @@
+package com.attenance.app.view.model
+
+
+data class UserModel(
+    val uid: String = "",
+    val name: String = "",
+    val email: String = "",
+    val mobile: String = ""
+)

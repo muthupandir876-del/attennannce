@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.attenance.app.view.fragment.RegisterFragment"
+        android:label="Register">
+        <action
+            android:id="@+id/action_registerFragment_to_attendanceFragment"
+            app:destination="@id/attendanceFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/attendancetonotificationnFragment"
+        android:name="com.attenance.app.view.fragment.AttendanceFragment"
+        android:label="Attendance">
+        <action
+            android:id="@+id/userotifica"
+            app:destination="@id/usernotiListFragment"/>
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/attendanceListFragment"
+        android:name="com.attenance.app.view.fragment.AttendanceListFragment"
+        android:label="Attendance List"/>
+    <fragment
+        android:id="@+id/usernotiListFragment"
+        android:name="com.attenance.app.view.fragment.AttendanceListFragment"
+        android:label="Attendance List"/>
+    <fragment
+        android:id="@+id/adminAllUserListFragment"
+        android:name="com.attenance.app.view.fragment.AdminAllUserListFragment"
+        android:label="All Users">
+        <action
+            android:id="@+id/action_adminAllUserListFragment_to_adminAttendanceFragment"
+            app:destination="@id/adminAttendanceListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.attenance.app.view.fragment.ProfileFragment"
+        android:label="Profile"/>
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.attenance.app.view.fragment.LoginFragment"
+        android:label="Login">
+
+        <!-- அட்மின் பக்கத்திற்குச் செல்லும்போது -->
+        <action
+            android:id="@+id/action_login_to_admin"
+            app:destination="@id/adminAllUserListFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+
+        <!-- யூசர் பக்கத்திற்குச் செல்லும்போது -->
+        <action
+            android:id="@+id/action_login_to_user"
+            app:destination="@id/attendanceFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+    <!-- Attendance Fragment -->
+    <fragment
+        android:id="@+id/attendanceFragment"
+        android:name="com.attenance.app.view.fragment.AttendanceFragment"
+        android:label="Attendance">
+
+        <!-- மற்ற Actions அப்படியே இருக்கட்டும் -->
+        <action
+            android:id="@+id/action_attendanceFragment_to_attendanceListFragment"
+            app:destination="@id/attendanceListFragment"/>
+        <action
+            android:id="@+id/action_attendanceFragment_to_profileFragment"
+            app:destination="@id/profileFragment"/>
+        <action
+            android:id="@+id/action_attendanceFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/attendanceFragment"
+            app:popUpToInclusive="true"/>
+
+        <!-- ✅ புது Action: User Notification Fragment-க்கு செல்ல -->
+        <action
+            android:id="@+id/action_attendanceFragment_to_userNotificationFragment"
+            app:destination="@id/userNotificationFragment" />
+    </fragment>
+
+    <!-- ✅ User Notification Fragment வரையறை -->
+    <fragment
+        android:id="@+id/userNotificationFragment"
+        android:name="com.attenance.app.view.fragment.UserNotificationFragment"
+        android:label="Notifications" />
+    <!-- Admin Attendance List Fragment -->
+
+    <fragment
+        android:id="@+id/adminAttendanceListFragment"
+        android:name="com.attenance.app.view.fragment.AdminnAttendanceListFragment"
+        android:label="Admin Attendance List">
+
+        <!-- ✅ இந்த ID சரியாக இருக்கிறதா எனப் பார்க்கவும் -->
+        <action
+            android:id="@+id/action_adminAttendanceListFragment_to_adminNotificationFragment"
+            app:destination="@id/adminNotificationFragment" />
+    </fragment>
+    <!-- ✅ Admin Notification Fragment-ஐ இங்கே வரையறுக்கவும் -->
+    <fragment
+        android:id="@+id/adminNotificationFragment"
+        android:name="com.attenance.app.view.fragment.AdminNotificationFragment"
+        android:label="Admin Notification" />
+</navigation>

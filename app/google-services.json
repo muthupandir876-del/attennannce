@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57282804892",
+    "project_id": "attenance-d3662",
+    "storage_bucket": "attenance-d3662.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57282804892:android:202097ad07e610ece98159",
+        "android_client_info": {
+          "package_name": "com.attenance.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoCOFKc-aQzlPCfFzgZm_zw_heS8m-jiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

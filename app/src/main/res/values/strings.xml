@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">kotlinbase</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    //customize font
+    <string name="app_font">OpenSans-Regular.ttf</string>
+    <string name="app_font_light">OpenSans-Light.ttf</string>
+    <string name="app_font_bold">OpenSans-Bold.ttf</string>
+    <string name="google_maps_key">AIzaSyCoCOFKc-aQzlPCfFzgZm_zw_heS8m-jiU</string>
+
+
+</resources>
